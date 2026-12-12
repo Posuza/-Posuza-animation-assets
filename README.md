@@ -15,3 +15,7 @@ Browser previews and rest poses are not full skeletal animation or Python-render
 ## Current human visual standard (supersedes prototype styling)
 
 Use [the human production catalog](manifests/Human_Production_Catalog.json) and [human visual standard](docs/Human_Visual_Standard.md). Alex, Maya, Daniel and painted supporting characters are canonical. Simplified SVG prototype characters are not approved for production. The [pose studio](web/motion-preview.html) and [scene composer](web/composer.html) now use the original human references rather than the vector cast.
+
+## Volume 3 visual asset expansion
+
+Six new scene plates and ten transparent props/signs are available in [Volume 3 gallery](web/volume3.html) and [catalog](manifests/Volume3_Asset_Catalog.json). Additional illustrated human references are distributed separately as `animation_asset_expansion_volume3.zip`; extract into the repository root and review before production. The gallery discovers the imported manifest when served via local HTTP. This update intentionally excludes voices, videos and skeletal rigging.

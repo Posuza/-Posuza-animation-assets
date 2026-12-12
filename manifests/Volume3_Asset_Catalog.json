@@ -1,0 +1,148 @@
+{
+  "version": 3,
+  "assets": [
+    {
+      "id": "therapy_room",
+      "kind": "scene",
+      "name": "Counselling room",
+      "path": "backgrounds/volume3/therapy_room.svg",
+      "style": "layered illustrated SVG",
+      "size": [
+        1080,
+        1920
+      ]
+    },
+    {
+      "id": "lecture_hall",
+      "kind": "scene",
+      "name": "Lecture hall",
+      "path": "backgrounds/volume3/lecture_hall.svg",
+      "style": "layered illustrated SVG",
+      "size": [
+        1080,
+        1920
+      ]
+    },
+    {
+      "id": "clinic_corridor",
+      "kind": "scene",
+      "name": "Clinic corridor",
+      "path": "backgrounds/volume3/clinic_corridor.svg",
+      "style": "layered illustrated SVG",
+      "size": [
+        1080,
+        1920
+      ]
+    },
+    {
+      "id": "night_bedroom",
+      "kind": "scene",
+      "name": "Bedroom at night",
+      "path": "backgrounds/volume3/night_bedroom.svg",
+      "style": "layered illustrated SVG",
+      "size": [
+        1080,
+        1920
+      ]
+    },
+    {
+      "id": "library_study",
+      "kind": "scene",
+      "name": "Library study area",
+      "path": "backgrounds/volume3/library_study.svg",
+      "style": "layered illustrated SVG",
+      "size": [
+        1080,
+        1920
+      ]
+    },
+    {
+      "id": "rainy_bus_stop",
+      "kind": "scene",
+      "name": "Rainy bus stop",
+      "path": "backgrounds/volume3/rainy_bus_stop.svg",
+      "style": "layered illustrated SVG",
+      "size": [
+        1080,
+        1920
+      ]
+    },
+    {
+      "id": "laptop",
+      "kind": "prop",
+      "name": "Laptop",
+      "path": "props/volume3/laptop.svg",
+      "transparent": true
+    },
+    {
+      "id": "clipboard",
+      "kind": "prop",
+      "name": "Clipboard",
+      "path": "props/volume3/clipboard.svg",
+      "transparent": true
+    },
+    {
+      "id": "backpack",
+      "kind": "prop",
+      "name": "Backpack",
+      "path": "props/volume3/backpack.svg",
+      "transparent": true
+    },
+    {
+      "id": "coffee_mug",
+      "kind": "prop",
+      "name": "Coffee mug",
+      "path": "props/volume3/coffee_mug.svg",
+      "transparent": true
+    },
+    {
+      "id": "office_chair",
+      "kind": "prop",
+      "name": "Office chair",
+      "path": "props/volume3/office_chair.svg",
+      "transparent": true
+    },
+    {
+      "id": "book_stack",
+      "kind": "prop",
+      "name": "Books",
+      "path": "props/volume3/book_stack.svg",
+      "transparent": true
+    },
+    {
+      "id": "direction_sign",
+      "kind": "prop",
+      "name": "Direction sign",
+      "path": "props/volume3/direction_sign.svg",
+      "transparent": true
+    },
+    {
+      "id": "warning_sign",
+      "kind": "prop",
+      "name": "Warning sign",
+      "path": "props/volume3/warning_sign.svg",
+      "transparent": true
+    },
+    {
+      "id": "whiteboard",
+      "kind": "prop",
+      "name": "Whiteboard",
+      "path": "props/volume3/whiteboard.svg",
+      "transparent": true
+    },
+    {
+      "id": "headphones",
+      "kind": "prop",
+      "name": "Headphones",
+      "path": "props/volume3/headphones.svg",
+      "transparent": true
+    }
+  ],
+  "character_import": {
+    "manifest": "manifests/Volume3_Illustrated_Import.json",
+    "status": "separate generated ZIP must be extracted; not included in this commit"
+  },
+  "notes": [
+    "Scene and prop SVGs are new original layered assets. No voices, videos or rigs."
+  ]
+}

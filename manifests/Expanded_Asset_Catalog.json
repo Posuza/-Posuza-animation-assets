@@ -1,0 +1,388 @@
+{
+  "version": "2026-12-12-expansion-01",
+  "origin": "Original programmatically authored SVG assets; no external images or paid services",
+  "counts": {
+    "characters": 10,
+    "environments": 10,
+    "props": 12,
+    "effects": 6
+  },
+  "assets": [
+    {
+      "path": "characters/expanded/nora.svg",
+      "type": "layered_character",
+      "name": "Nora",
+      "role": "adult commuter",
+      "skin": "#A86E4E",
+      "shirt": "#0E7490",
+      "body_scale": [
+        1,
+        1
+      ],
+      "view": "front",
+      "rig": "named nested transform groups; rest pose only",
+      "pivot_space": "parent SVG coordinates"
+    },
+    {
+      "path": "characters/expanded/leo.svg",
+      "type": "layered_character",
+      "name": "Leo",
+      "role": "young adult student",
+      "skin": "#E8B28C",
+      "shirt": "#D97706",
+      "body_scale": [
+        0.86,
+        0.96
+      ],
+      "view": "front",
+      "rig": "named nested transform groups; rest pose only",
+      "pivot_space": "parent SVG coordinates"
+    },
+    {
+      "path": "characters/expanded/amina.svg",
+      "type": "layered_character",
+      "name": "Amina",
+      "role": "adult professional",
+      "skin": "#70432E",
+      "shirt": "#7C3AED",
+      "body_scale": [
+        0.96,
+        1.03
+      ],
+      "view": "front",
+      "rig": "named nested transform groups; rest pose only",
+      "pivot_space": "parent SVG coordinates"
+    },
+    {
+      "path": "characters/expanded/kenji.svg",
+      "type": "layered_character",
+      "name": "Kenji",
+      "role": "older adult",
+      "skin": "#E1AD85",
+      "shirt": "#2563EB",
+      "body_scale": [
+        1.04,
+        0.93
+      ],
+      "view": "front",
+      "rig": "named nested transform groups; rest pose only",
+      "pivot_space": "parent SVG coordinates"
+    },
+    {
+      "path": "characters/expanded/rosa.svg",
+      "type": "layered_character",
+      "name": "Rosa",
+      "role": "older adult",
+      "skin": "#C88A65",
+      "shirt": "#BE185D",
+      "body_scale": [
+        1.08,
+        0.91
+      ],
+      "view": "front",
+      "rig": "named nested transform groups; rest pose only",
+      "pivot_space": "parent SVG coordinates"
+    },
+    {
+      "path": "characters/expanded/sam.svg",
+      "type": "layered_character",
+      "name": "Sam",
+      "role": "adult technician",
+      "skin": "#E9BDA0",
+      "shirt": "#15803D",
+      "body_scale": [
+        1.15,
+        1.04
+      ],
+      "view": "front",
+      "rig": "named nested transform groups; rest pose only",
+      "pivot_space": "parent SVG coordinates"
+    },
+    {
+      "path": "characters/expanded/imani.svg",
+      "type": "layered_character",
+      "name": "Imani",
+      "role": "adult artist",
+      "skin": "#885139",
+      "shirt": "#DB2777",
+      "body_scale": [
+        0.92,
+        1.07
+      ],
+      "view": "front",
+      "rig": "named nested transform groups; rest pose only",
+      "pivot_space": "parent SVG coordinates"
+    },
+    {
+      "path": "characters/expanded/eli.svg",
+      "type": "layered_character",
+      "name": "Eli",
+      "role": "adult service worker",
+      "skin": "#F0C4A4",
+      "shirt": "#4338CA",
+      "body_scale": [
+        1.03,
+        1
+      ],
+      "view": "front",
+      "rig": "named nested transform groups; rest pose only",
+      "pivot_space": "parent SVG coordinates"
+    },
+    {
+      "path": "characters/expanded/jun.svg",
+      "type": "layered_character",
+      "name": "Jun",
+      "role": "teen student",
+      "skin": "#DDA57A",
+      "shirt": "#0284C7",
+      "body_scale": [
+        0.78,
+        0.86
+      ],
+      "view": "front",
+      "rig": "named nested transform groups; rest pose only",
+      "pivot_space": "parent SVG coordinates"
+    },
+    {
+      "path": "characters/expanded/milo.svg",
+      "type": "layered_character",
+      "name": "Milo",
+      "role": "school-age child",
+      "skin": "#B97B59",
+      "shirt": "#EA580C",
+      "body_scale": [
+        0.72,
+        0.72
+      ],
+      "view": "front",
+      "rig": "named nested transform groups; rest pose only",
+      "pivot_space": "parent SVG coordinates"
+    },
+    {
+      "path": "backgrounds/expanded/hospital_waiting.svg",
+      "type": "environment",
+      "name": "Hospital waiting room",
+      "setting": "interior",
+      "layers": [
+        "background",
+        "midground",
+        "foreground"
+      ],
+      "aspect": "2:1",
+      "note": "flat vector plate; crop or extend for vertical framing"
+    },
+    {
+      "path": "backgrounds/expanded/classroom.svg",
+      "type": "environment",
+      "name": "Classroom",
+      "setting": "interior",
+      "layers": [
+        "background",
+        "midground",
+        "foreground"
+      ],
+      "aspect": "2:1",
+      "note": "flat vector plate; crop or extend for vertical framing"
+    },
+    {
+      "path": "backgrounds/expanded/grocery.svg",
+      "type": "environment",
+      "name": "Grocery store",
+      "setting": "interior",
+      "layers": [
+        "background",
+        "midground",
+        "foreground"
+      ],
+      "aspect": "2:1",
+      "note": "flat vector plate; crop or extend for vertical framing"
+    },
+    {
+      "path": "backgrounds/expanded/library.svg",
+      "type": "environment",
+      "name": "Library",
+      "setting": "interior",
+      "layers": [
+        "background",
+        "midground",
+        "foreground"
+      ],
+      "aspect": "2:1",
+      "note": "flat vector plate; crop or extend for vertical framing"
+    },
+    {
+      "path": "backgrounds/expanded/bus_interior.svg",
+      "type": "environment",
+      "name": "City bus interior",
+      "setting": "interior",
+      "layers": [
+        "background",
+        "midground",
+        "foreground"
+      ],
+      "aspect": "2:1",
+      "note": "flat vector plate; crop or extend for vertical framing"
+    },
+    {
+      "path": "backgrounds/expanded/rainy_street.svg",
+      "type": "environment",
+      "name": "Rainy street",
+      "setting": "outdoor",
+      "layers": [
+        "background",
+        "midground",
+        "foreground"
+      ],
+      "aspect": "2:1",
+      "note": "flat vector plate; crop or extend for vertical framing"
+    },
+    {
+      "path": "backgrounds/expanded/playground.svg",
+      "type": "environment",
+      "name": "Playground",
+      "setting": "outdoor",
+      "layers": [
+        "background",
+        "midground",
+        "foreground"
+      ],
+      "aspect": "2:1",
+      "note": "flat vector plate; crop or extend for vertical framing"
+    },
+    {
+      "path": "backgrounds/expanded/rooftop_evening.svg",
+      "type": "environment",
+      "name": "Rooftop at dusk",
+      "setting": "outdoor",
+      "layers": [
+        "background",
+        "midground",
+        "foreground"
+      ],
+      "aspect": "2:1",
+      "note": "flat vector plate; crop or extend for vertical framing"
+    },
+    {
+      "path": "backgrounds/expanded/meeting_room.svg",
+      "type": "environment",
+      "name": "Meeting room",
+      "setting": "interior",
+      "layers": [
+        "background",
+        "midground",
+        "foreground"
+      ],
+      "aspect": "2:1",
+      "note": "flat vector plate; crop or extend for vertical framing"
+    },
+    {
+      "path": "backgrounds/expanded/park_path.svg",
+      "type": "environment",
+      "name": "Quiet park path",
+      "setting": "outdoor",
+      "layers": [
+        "background",
+        "midground",
+        "foreground"
+      ],
+      "aspect": "2:1",
+      "note": "flat vector plate; crop or extend for vertical framing"
+    },
+    {
+      "path": "props/expanded/phone.svg",
+      "type": "prop",
+      "transparent": true
+    },
+    {
+      "path": "props/expanded/notebook.svg",
+      "type": "prop",
+      "transparent": true
+    },
+    {
+      "path": "props/expanded/coffee_cup.svg",
+      "type": "prop",
+      "transparent": true
+    },
+    {
+      "path": "props/expanded/backpack.svg",
+      "type": "prop",
+      "transparent": true
+    },
+    {
+      "path": "props/expanded/laptop.svg",
+      "type": "prop",
+      "transparent": true
+    },
+    {
+      "path": "props/expanded/umbrella.svg",
+      "type": "prop",
+      "transparent": true
+    },
+    {
+      "path": "props/expanded/chair.svg",
+      "type": "prop",
+      "transparent": true
+    },
+    {
+      "path": "props/expanded/clock.svg",
+      "type": "prop",
+      "transparent": true
+    },
+    {
+      "path": "props/expanded/price_tag.svg",
+      "type": "prop",
+      "transparent": true
+    },
+    {
+      "path": "props/expanded/shopping_basket.svg",
+      "type": "prop",
+      "transparent": true
+    },
+    {
+      "path": "props/expanded/door.svg",
+      "type": "prop",
+      "transparent": true
+    },
+    {
+      "path": "props/expanded/speech_bubble.svg",
+      "type": "prop",
+      "transparent": true
+    },
+    {
+      "path": "effects/expanded/rain.svg",
+      "type": "effect_overlay",
+      "transparent": true,
+      "note": "static overlay; animate transform/opacity in compositor"
+    },
+    {
+      "path": "effects/expanded/dust.svg",
+      "type": "effect_overlay",
+      "transparent": true,
+      "note": "static overlay; animate transform/opacity in compositor"
+    },
+    {
+      "path": "effects/expanded/impact.svg",
+      "type": "effect_overlay",
+      "transparent": true,
+      "note": "static overlay; animate transform/opacity in compositor"
+    },
+    {
+      "path": "effects/expanded/speed_lines.svg",
+      "type": "effect_overlay",
+      "transparent": true,
+      "note": "static overlay; animate transform/opacity in compositor"
+    },
+    {
+      "path": "effects/expanded/focus_ring.svg",
+      "type": "effect_overlay",
+      "transparent": true,
+      "note": "static overlay; animate transform/opacity in compositor"
+    },
+    {
+      "path": "effects/expanded/light_glow.svg",
+      "type": "effect_overlay",
+      "transparent": true,
+      "note": "static overlay; animate transform/opacity in compositor"
+    }
+  ]
+}

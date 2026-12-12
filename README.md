@@ -11,3 +11,7 @@ Private reusable animation asset library for Mind in Motion. Original reference 
 - [Machine-readable catalog](manifests/Volume2_Asset_Catalog.json).
 
 Browser previews and rest poses are not full skeletal animation or Python-renderer integration.
+
+## Current human visual standard (supersedes prototype styling)
+
+Use [the human production catalog](manifests/Human_Production_Catalog.json) and [human visual standard](docs/Human_Visual_Standard.md). Alex, Maya, Daniel and painted supporting characters are canonical. Simplified SVG prototype characters are not approved for production. The [pose studio](web/motion-preview.html) and [scene composer](web/composer.html) now use the original human references rather than the vector cast.

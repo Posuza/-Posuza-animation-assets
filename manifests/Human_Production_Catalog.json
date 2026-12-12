@@ -1,0 +1,260 @@
+{
+  "version": 1,
+  "style": "semi-realistic illustrated human / cinematic anime-inspired 2D",
+  "production": {
+    "allow_reference_cast": [
+      "alex",
+      "maya",
+      "daniel",
+      "supporting_man",
+      "supporting_woman",
+      "elder_man"
+    ],
+    "allow_stick_figures": false,
+    "allow_geometric_character_fallback": false,
+    "require_human_approval_for_new_identity": true
+  },
+  "canonical_references": [
+    {
+      "id": "alex",
+      "name": "Alex",
+      "source": "characters/alex/Alex_turnaround_and_parts.png",
+      "parts": "characters/alex/Alex_parts_sheet.png",
+      "presets": {
+        "front": [
+          0,
+          15,
+          182,
+          641
+        ],
+        "three_quarter": [
+          182,
+          15,
+          111,
+          641
+        ],
+        "side": [
+          298,
+          15,
+          104,
+          641
+        ],
+        "back": [
+          402,
+          15,
+          167,
+          641
+        ]
+      },
+      "basis": [
+        1100,
+        733
+      ]
+    },
+    {
+      "id": "maya",
+      "name": "Maya",
+      "source": "characters/maya/Maya_turnaround_and_poses.png",
+      "parts": "characters/maya/Maya_parts_sheet.png",
+      "presets": {},
+      "note": "Manual crop required; exact pose coordinates are not verified."
+    },
+    {
+      "id": "daniel",
+      "name": "Daniel",
+      "source": "characters/daniel/Daniel_turnaround_and_poses.png",
+      "parts": "characters/daniel/Daniel_parts_sheet.png",
+      "presets": {},
+      "note": "Manual crop required; exact pose coordinates are not verified."
+    },
+    {
+      "id": "supporting_man",
+      "name": "Supporting man",
+      "source": "characters/supporting_cast/Supporting_Cast_Master.png",
+      "basis": [
+        1100,
+        733
+      ],
+      "presets": {
+        "front": [
+          184,
+          8,
+          65,
+          211
+        ],
+        "three_quarter": [
+          258,
+          8,
+          61,
+          211
+        ],
+        "side": [
+          324,
+          8,
+          50,
+          211
+        ],
+        "back_three_quarter": [
+          375,
+          8,
+          62,
+          211
+        ],
+        "back": [
+          438,
+          8,
+          67,
+          211
+        ]
+      }
+    },
+    {
+      "id": "supporting_woman",
+      "name": "Supporting woman",
+      "source": "characters/supporting_cast/Supporting_Cast_Master.png",
+      "basis": [
+        1100,
+        733
+      ],
+      "presets": {
+        "front": [
+          184,
+          246,
+          65,
+          214
+        ],
+        "three_quarter": [
+          258,
+          246,
+          61,
+          214
+        ],
+        "side": [
+          324,
+          246,
+          50,
+          214
+        ],
+        "back_three_quarter": [
+          375,
+          246,
+          62,
+          214
+        ],
+        "back": [
+          438,
+          246,
+          67,
+          214
+        ]
+      }
+    },
+    {
+      "id": "elder_man",
+      "name": "Older man",
+      "source": "characters/supporting_cast/Supporting_Cast_Master.png",
+      "basis": [
+        1100,
+        733
+      ],
+      "presets": {
+        "front": [
+          184,
+          482,
+          65,
+          224
+        ],
+        "three_quarter": [
+          258,
+          482,
+          61,
+          224
+        ],
+        "side": [
+          324,
+          482,
+          50,
+          224
+        ],
+        "back_three_quarter": [
+          375,
+          482,
+          62,
+          224
+        ],
+        "back": [
+          438,
+          482,
+          67,
+          224
+        ]
+      }
+    }
+  ],
+  "excluded_prototype_paths": [
+    "characters/Character_Design_Preview.png",
+    "characters/expanded/amina.svg",
+    "characters/expanded/eli.svg",
+    "characters/expanded/imani.svg",
+    "characters/expanded/jun.svg",
+    "characters/expanded/kenji.svg",
+    "characters/expanded/leo.svg",
+    "characters/expanded/milo.svg",
+    "characters/expanded/nora.svg",
+    "characters/expanded/rosa.svg",
+    "characters/expanded/sam.svg",
+    "characters/volume2/ada/front.svg",
+    "characters/volume2/ada/three_quarter.svg",
+    "characters/volume2/ada/side.svg",
+    "characters/volume2/ada/back.svg",
+    "characters/volume2/omar/front.svg",
+    "characters/volume2/omar/three_quarter.svg",
+    "characters/volume2/omar/side.svg",
+    "characters/volume2/omar/back.svg",
+    "characters/volume2/lin/front.svg",
+    "characters/volume2/lin/three_quarter.svg",
+    "characters/volume2/lin/side.svg",
+    "characters/volume2/lin/back.svg",
+    "characters/volume2/grace/front.svg",
+    "characters/volume2/grace/three_quarter.svg",
+    "characters/volume2/grace/side.svg",
+    "characters/volume2/grace/back.svg",
+    "characters/volume2/tariq/front.svg",
+    "characters/volume2/tariq/three_quarter.svg",
+    "characters/volume2/tariq/side.svg",
+    "characters/volume2/tariq/back.svg",
+    "characters/volume2/mei/front.svg",
+    "characters/volume2/mei/three_quarter.svg",
+    "characters/volume2/mei/side.svg",
+    "characters/volume2/mei/back.svg",
+    "characters/volume2/noah/front.svg",
+    "characters/volume2/noah/three_quarter.svg",
+    "characters/volume2/noah/side.svg",
+    "characters/volume2/noah/back.svg",
+    "characters/volume2/sofia/front.svg",
+    "characters/volume2/sofia/three_quarter.svg",
+    "characters/volume2/sofia/side.svg",
+    "characters/volume2/sofia/back.svg",
+    "characters/volume2/ivy/front.svg",
+    "characters/volume2/ivy/three_quarter.svg",
+    "characters/volume2/ivy/side.svg",
+    "characters/volume2/ivy/back.svg",
+    "characters/volume2/ben/front.svg",
+    "characters/volume2/ben/three_quarter.svg",
+    "characters/volume2/ben/side.svg",
+    "characters/volume2/ben/back.svg",
+    "characters/volume2/zara/front.svg",
+    "characters/volume2/zara/three_quarter.svg",
+    "characters/volume2/zara/side.svg",
+    "characters/volume2/zara/back.svg",
+    "characters/volume2/kai/front.svg",
+    "characters/volume2/kai/three_quarter.svg",
+    "characters/volume2/kai/side.svg",
+    "characters/volume2/kai/back.svg"
+  ],
+  "notes": [
+    "Reference sheets are not automatically extracted skeletal rigs.",
+    "New characters must match realistic human anatomy, proportionate heads, expressive eyes, hands and shaded clothing.",
+    "Do not substitute the archived simplified vectors for missing human assets."
+  ]
+}

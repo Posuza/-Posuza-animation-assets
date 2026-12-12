@@ -1,0 +1,108 @@
+{
+  "status": "REFERENCE_ONLY",
+  "original_cast_folder": "https://drive.google.com/drive/folders/1tos98IpezNeGREI9FSh7P64zHyoIcOaM",
+  "rules": [
+    "Preserve original Alex, Maya and Daniel designs. New supporting characters are optional, not replacements.",
+    "Use image references for design and staging; separate parts, construct rigs and verify motion before animation.",
+    "Cropped backgrounds are layout references; generate or paint full-resolution plates matching them for final shots.",
+    "Maintain scene geography, light direction, clothing, props and continuity per shot. Do not publish if required assets cannot be accessed."
+  ],
+  "files": [
+    {
+      "filename": "Apartment.png",
+      "dimensions": [
+        754,
+        273
+      ],
+      "sha256": "6a3018766e0b1d55406fa9f3003893fe450c92f67f6015860a27d28fa4901a1c"
+    },
+    {
+      "filename": "Cafe.png",
+      "dimensions": [
+        751,
+        273
+      ],
+      "sha256": "5fe58e4b5bbd1b235fff7ef2b58d8029cfc0e08277589fbdb827cc0516ced41a"
+    },
+    {
+      "filename": "City_Street.png",
+      "dimensions": [
+        754,
+        244
+      ],
+      "sha256": "907aca808336a8e18513d6bb39897a632d5547061943e53db1c8655e9b486485"
+    },
+    {
+      "filename": "Elder_Man.png",
+      "dimensions": [
+        1536,
+        350
+      ],
+      "sha256": "3e24054770de086676a389c22287da9928a99367a8394b84c339902c9dce83e1"
+    },
+    {
+      "filename": "Locations_and_Props_Master.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "sha256": "e15f998d2b4d91ed305352e3079221fad709648922912c9241678a0c4e3f283b"
+    },
+    {
+      "filename": "Office.png",
+      "dimensions": [
+        754,
+        239
+      ],
+      "sha256": "84b29363f452085574b18e17d35716d8ed03657a401930fb967b78c36bd0330b"
+    },
+    {
+      "filename": "Park.png",
+      "dimensions": [
+        751,
+        239
+      ],
+      "sha256": "c9ea266b437542f9ba9ad9420984ade99abfa7d8e333c8d439df57520b5e4e9e"
+    },
+    {
+      "filename": "Props_Reference.png",
+      "dimensions": [
+        1536,
+        227
+      ],
+      "sha256": "17281474a19f07347eed511ac9e17d6cf5ab1f3e298eb2c631c0e3e87fe2cf11"
+    },
+    {
+      "filename": "Supporting_Cast_Master.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "sha256": "41e582dd7ca6d9832a46c87ced19cc47dbc928a02d78d5176c08e748af3278c6"
+    },
+    {
+      "filename": "Supporting_Man.png",
+      "dimensions": [
+        1536,
+        328
+      ],
+      "sha256": "0ed94b9a3c7ab60ded116bfa9afe9be3a1e817f155344d7f3fabc1fcd2dbbd00"
+    },
+    {
+      "filename": "Supporting_Woman.png",
+      "dimensions": [
+        1536,
+        319
+      ],
+      "sha256": "6a025cdd0b2271f8ed23496d33c3e675d7e5a353f9efcccabc0341723545a55e"
+    },
+    {
+      "filename": "Train_Station.png",
+      "dimensions": [
+        751,
+        244
+      ],
+      "sha256": "2ae2ac4c528a09f37e3b3bf94104f83ea27951e12691e4df32b7d9ded532fa02"
+    }
+  ]
+}
